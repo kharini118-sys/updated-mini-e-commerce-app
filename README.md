@@ -1,1 +1,0 @@
-# updated-mini-e-commerce-app
